@@ -1,149 +1,23 @@
 {
   "schema_version": 1,
   "scan": {
-    "time_iso": "2026-12-30T01:29",
-    "time_pl": "30.12.2026 01:29",
-    "date": "2026-12-30",
+    "time_iso": "2027-01-02T01:29",
+    "time_pl": "02.01.2027 01:29",
+    "date": "2027-01-02",
     "interval": "1D",
     "rsi_period": 14,
     "data_source": "Twelve Data + stooq + Finnhub + Yahoo Finance",
-    "total_signals": 10
+    "total_signals": 1
   },
   "market": {
-    "vix": 15.55,
-    "breadth_sp500_above_ma50_pct": 50.5
+    "vix": 17.69,
+    "breadth_sp500_above_ma50_pct": 36.2
   },
   "btc_onchain": {
-    "fear_greed": 10,
+    "fear_greed": 12,
     "fear_greed_label": "Extreme Fear"
   },
   "signals": [
-    {
-      "ticker": "NVDA",
-      "group": "USA S&P500",
-      "tier_report": "DO_OBSERWACJI",
-      "tier_journal": "T2",
-      "divergence": {
-        "date_prev": "2026-11-20",
-        "price_prev": 125.53,
-        "rsi_prev": 14.45,
-        "date_last": "2026-12-15",
-        "price_last": 119.22,
-        "rsi_last": 29.33,
-        "current_price": 140.11,
-        "current_rsi": 46.19,
-        "macd_divergence": true,
-        "vol_ratio": 0.4799,
-        "vol_vs_avg20": 0.5169,
-        "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
-        "trough_low": 119.11,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 148.5347,
-        "t1_target": 148.5347,
-        "t2_target": 156.9594,
-        "atr_for_trail": 5.6165,
-        "pct_upside": 6.0,
-        "pct_upside_t2": 12.0,
-        "confidence": 53,
-        "conf_label": "moderate",
-        "conf_color": "#d68910",
-        "rr_ratio": 0.86,
-        "stop_loss": 130.3023,
-        "position_sizes": {
-          "0.5%": 7.1,
-          "1%": 14.3,
-          "2%": 28.6,
-          "stop_pct": 7.0
-        },
-        "ma50": 164.22,
-        "ma100": 193.65,
-        "ma200": 197.66,
-        "weekly_rsi": 36.1,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": {
-        "rating_label": "buy",
-        "rating_color": "#27ae60",
-        "analyst_count": 71,
-        "next_earnings": "15 Nov 2027",
-        "headlines": [
-          "Why NGL Energy Partners Stock Soared 12% Higher Today",
-          "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in..."
-        ],
-        "insider": "SELLING (14 sell vs 6 buy)"
-      },
-      "ai_analysis": {
-        "verdict": "NIEGRYWALNY",
-        "summary": "Za: - Wolumen 2. dołka niższy o 52% (vol_ratio ~0.48) — silne wyczerpanie sprzedających ✅ - Potwierdzenie: TAK — bar po dołku zamknął wyżej ✅ - Analitycy: 71 rekomendacji \"buy\" ✅ - RSI dołka 1 = 14.45 — ekstremalna wyprzedaż historycznie wysokie WR ✅ Przeciw: - MA50 = 164.22, cena 140.11 — cena jest 14.7% poniżej MA50 (średnia 50-sesyjna), MA100 = 193.65 (-27.6%) — cena głęboko w trendzie spadkowym ❌ - Weekly RSI = 36.1 — słaby/neutralny, trend tygodniowy bez potwierdzenia ❌ - Insider: 14 sprzedaży vs 6 kupna — smart money wychodzi ❌ - Swieca 2. dołka: Bearish close — brak byczego odrzucenia ❌ - R:R = 0.86 — poniżej akceptowalnego minimum 1.5 ❌ - RSI obecny 46 — daleko od strefy wyprzedanej, korekta może kontynuować ❌ - Cel +6%, stop -7% — asymetria odwrócona na niekorzyść ❌ Decyzja: Zbyt wiele czerwonych flag. Insiderzy sprzedają agresywnie, cena 28% poniżej MA100, R:R poniżej 0.9. Dynam jest technicznie interesująca, ale to pułapka niedźwiedzia dopóki nie wróci powyżej MA50 (~164). Nie gramy."
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "group": "USA S&P500",
-      "tier_report": "DO_OBSERWACJI",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-11-20",
-        "price_prev": 265.29,
-        "rsi_prev": 27.19,
-        "date_last": "2026-12-15",
-        "price_last": 262.57,
-        "rsi_last": 33.94,
-        "current_price": 285.55,
-        "current_rsi": 49.96,
-        "macd_divergence": true,
-        "vol_ratio": 0.5135,
-        "vol_vs_avg20": 0.6661,
-        "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
-        "trough_low": 262.23001,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 295.7693,
-        "t1_target": 295.7693,
-        "t2_target": 310.5578,
-        "atr_for_trail": 6.8129,
-        "pct_upside": 3.6,
-        "pct_upside_t2": 8.8,
-        "confidence": 48,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.51,
-        "stop_loss": 265.5615,
-        "position_sizes": {
-          "0.5%": 7.1,
-          "1%": 14.3,
-          "2%": 28.6,
-          "stop_pct": 7.0
-        },
-        "ma50": 290.34,
-        "ma100": 317.46,
-        "ma200": 333.75,
-        "weekly_rsi": 42.2,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": {
-        "rating_label": "buy",
-        "rating_color": "#27ae60",
-        "analyst_count": 68,
-        "next_earnings": "26 Oct 2027",
-        "headlines": [
-          "Why Fortinet Stock Was Up Today",
-          "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — ..."
-        ],
-        "insider": "BUYING (17 buy vs 0 sell)"
-      },
-      "ai_analysis": {
-        "verdict": "NIEGRYWALNY",
-        "summary": "Za: - Wolumen 2. dołka niższy o 48% — wyczerpanie sprzedających ✅ - Insider: 17 kupna vs 0 sprzedaży — bardzo mocny sygnał smart money ✅ - Potwierdzenie: TAK ✅ - Wyniki dopiero 26 Oct 2027 — brak ryzyka binarnego w oknie swing ✅ - Weekly RSI = 42.2 — neutralny, nie negatywny ✅ Przeciw: - R:R = 0.51 — katastrofalnie niskie, ryzyko ~7% dla zysku ~3.6% ❌ - Swieca 2. dołka: Bearish close ❌ - Siła sygnału: 48/100 — klasyfikacja \"weak\" ❌ - Cena blisko MA50 (290.34) ale RSI 50 — brak strefy wyprzedania ❌ - MA100 = 317.46 — 10% nad głową, opór strukturalny ❌ Decyzja: Insiderzy kupują — to pozytywne i wrócimy do GOOGL w sekcji 4. Ale jako swing trade R:R = 0.51 jest nie do przyjęcia. Cel za blisko, stop za daleko. Sygnał słaby (48/100). Nie gramy tego setupu."
-      }
-    },
     {
       "ticker": "NKE",
       "group": "USA S&P500",
@@ -152,41 +26,41 @@
       "divergence": {
         "date_prev": "2026-11-20",
         "price_prev": 32.92,
-        "rsi_prev": 31.64,
+        "rsi_prev": 31.57,
         "date_last": "2026-12-18",
         "price_last": 31.75,
-        "rsi_last": 34.2,
-        "current_price": 33.42,
-        "current_rsi": 44.37,
+        "rsi_last": 34.18,
+        "current_price": 32.44,
+        "current_rsi": 39.71,
         "macd_divergence": false,
         "vol_ratio": 2.297,
-        "vol_vs_avg20": 0.6697,
+        "vol_vs_avg20": 0.8736,
         "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
         "trough_low": 31.71,
         "confirmed": true
       },
       "estimate": {
-        "target_price": 34.8423,
-        "t1_target": 34.8423,
-        "t2_target": 36.5844,
-        "atr_for_trail": 0.9482,
-        "pct_upside": 4.3,
-        "pct_upside_t2": 9.5,
+        "target_price": 33.76,
+        "t1_target": 33.76,
+        "t2_target": 35.448,
+        "atr_for_trail": 0.88,
+        "pct_upside": 4.1,
+        "pct_upside_t2": 9.3,
         "confidence": 6,
         "conf_label": "weak",
         "conf_color": "#c0392b",
-        "rr_ratio": 0.7,
+        "rr_ratio": 1.26,
         "stop_loss": 31.3918,
         "position_sizes": {
-          "0.5%": 8.2,
-          "1%": 16.5,
-          "2%": 33.0,
-          "stop_pct": 6.1
+          "0.5%": 15.5,
+          "1%": 30.9,
+          "2%": 61.9,
+          "stop_pct": 3.2
         },
-        "ma50": 36.08,
-        "ma100": 36.81,
-        "ma200": 40.79,
-        "weekly_rsi": 38.5,
+        "ma50": 35.88,
+        "ma100": 36.62,
+        "ma200": 40.57,
+        "weekly_rsi": 36.6,
         "weekly_rsi_down": false,
         "earnings_warning": false,
         "analyst_conflict": false
@@ -197,429 +71,49 @@
         "analyst_count": 50,
         "next_earnings": "29 Sep 2027",
         "headlines": [
-          "A $400,000 Portfolio in WesBanco, Prudential and Nike Pays $19,844 a Year in Div...",
-          "Lululemon Stock Is 81% Below Its Record After a “Terrible Holiday”"
+          "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+          "Cisco best performing Dow 30 stock of 2026, while Nike is the worst"
         ],
         "insider": "BUYING (14 buy vs 6 sell)"
       },
-      "ai_analysis": null
-    },
-    {
-      "ticker": "QCOM",
-      "group": "USA S&P500",
-      "tier_report": "HIDDEN",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-11-20",
-        "price_prev": 149.94,
-        "rsi_prev": 34.47,
-        "date_last": "2026-12-15",
-        "price_last": 145.98,
-        "rsi_last": 37.27,
-        "current_price": 163.08,
-        "current_rsi": 49.64,
-        "macd_divergence": false,
-        "vol_ratio": 0.3514,
-        "vol_vs_avg20": 0.3978,
-        "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
-        "trough_low": 145.82001,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 171.6166,
-        "t1_target": 171.6166,
-        "t2_target": 180.1974,
-        "atr_for_trail": 5.6911,
-        "pct_upside": 5.2,
-        "pct_upside_t2": 10.5,
-        "confidence": 30,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.75,
-        "stop_loss": 151.6644,
-        "position_sizes": {
-          "0.5%": 7.1,
-          "1%": 14.3,
-          "2%": 28.6,
-          "stop_pct": 7.0
-        },
-        "ma50": 166.86,
-        "ma100": 170.93,
-        "ma200": 173.48,
-        "weekly_rsi": 47.5,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": {
-        "rating_label": "hold",
-        "rating_color": "#d68910",
-        "analyst_count": 46,
-        "next_earnings": "2 Nov 2027",
-        "headlines": [
-          "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-          "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $4..."
-        ],
-        "insider": "SELLING (17 sell vs 3 buy)"
-      },
-      "ai_analysis": null
-    },
-    {
-      "ticker": "INTU",
-      "group": "USA S&P500",
-      "tier_report": "DO_OBSERWACJI",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-11-20",
-        "price_prev": 270.44,
-        "rsi_prev": 26.21,
-        "date_last": "2026-12-16",
-        "price_last": 269.89,
-        "rsi_last": 34.55,
-        "current_price": 277.85,
-        "current_rsi": 43.33,
-        "macd_divergence": false,
-        "vol_ratio": 0.5222,
-        "vol_vs_avg20": 0.4896,
-        "candle_pattern": "Bullish close (zamkniecie blisko szczytu sesji)",
-        "trough_low": 264.45999,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 284.44,
-        "t1_target": 284.44,
-        "t2_target": 300.5364,
-        "atr_for_trail": 7.5621,
-        "pct_upside": 2.4,
-        "pct_upside_t2": 8.2,
-        "confidence": 48,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.4,
-        "stop_loss": 261.3783,
-        "position_sizes": {
-          "0.5%": 8.4,
-          "1%": 16.9,
-          "2%": 33.7,
-          "stop_pct": 5.9
-        },
-        "ma50": 305.79,
-        "ma100": 313.4,
-        "ma200": 329.53,
-        "weekly_rsi": 39.0,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": {
-        "rating_label": "hold",
-        "rating_color": "#d68910",
-        "analyst_count": 40,
-        "next_earnings": "18 Nov 2027",
-        "headlines": [
-          "The SaaSpocalypse isn't over. It's just gone into stealth mode",
-          "Intuit Stock Is Having Its Worst Year Since 1996 as CFO Sells 97% of Shares"
-        ],
-        "insider": "SELLING (20 sell vs 0 buy)"
-      },
       "ai_analysis": {
         "verdict": "NIEGRYWALNY",
-        "summary": "Za: - Wolumen 2. dołka niższy o 47% ✅ - Swieca 2. dołka: Bullish close — jedyna bycza świeca wśród trzech sygnałów ✅ - Potwierdzenie: TAK ✅ - PEG = 0.8 — atrakcyjne fundamentalnie ✅ Przeciw: - MACD: NIE — brak potwierdzenia momentu (wskaźnik trendu/dynamiki) ❌ - R:R = 0.4 — najgorszy ze wszystkich trzech ❌ - MA50 = 305.79 (-9.1%), MA100 = 313.4 (-11.1%) — cena głęboko pod obiema średnimi ❌ - Weekly RSI = 39.0 — słaby/neutralny ❌ - Insider: 20 sprzedaży vs 0 kupna — masowe wyjście insiderów, CFO sprzedał 97% udziałów ❌ - Analitycy: \"hold\" (40) — brak entuzjazmu profesjonalistów ❌ - Nagłówki: \"Najgorszy rok od 1996\", \"SaaSpocalypse\" ❌ Decyzja: CFO sprzedał 97% udziałów — to jeden z najsilniejszych negatywnych sygnałów insider. R:R=0.4 dyskwalifikuje setup bez dalszej analizy. Zdecydowanie nie gramy."
+        "summary": "Za: - Dywergencja bycza RSI potwierdzona: cena niżej (32.92 → 31.75), RSI wyżej (31.57 → 34.18) ✓ - Potwierdzenie: TAK — bar po dołku zamknął wyżej (+5pp WR historycznie) ✓ - Insiderzy kupują: 14 buy vs 6 sell — smart money po stronie byczej ✓ - RSI < 40 — obszar wyprzedania ✓ Przeciw: - Wolumen 2. dołka WYŻSZY 2.30x — klasyczny paniczny dumping, brak wyczerpania podaży. To najważniejszy sygnał ostrzegawczy. - Cena oddalona od MA50 o -9.6% i MA100 o -11.4% — brak pobliskiego wsparcia techniczne (poziom, gdzie popyt historycznie wchodzi) - Weekly RSI 36.6 — tygodniowy trend nadal słaby/neutralny, brak potwierdzenia z wyższego interwału - Siła sygnału: 6/100 — skaner sam ocenia ten setup jako ekstremalnie słaby - MACD (wskaźnik momentum) bez potwierdzenia - NKE to najgorszy stock Dow 30 w 2026 — fundamentalny weak hand - Swieca 2. dołka: Bearish close — sprzedawcy dominowali na zamknięciu - R:R 1.26x — poniżej minimalnego progu 1.5x dla akceptowalnego trade'u - Breadth 36% — środowisko rynkowe działa przeciwko sygnałowi Decyzja: Nie grać. Wolumen 2.30x na 2. dołku dyskwalifikuje setup w pierwszej kolejności. Reszta wskaźników tylko potwierdza \"nie\". Jedynym plusem są insiderzy — ale to sygnał długoterminowy, nie swing."
       }
-    },
-    {
-      "ticker": "ETN",
-      "group": "USA S&P500",
-      "tier_report": "HIDDEN",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-11-20",
-        "price_prev": 311.33,
-        "rsi_prev": 31.11,
-        "date_last": "2026-12-15",
-        "price_last": 306.34,
-        "rsi_last": 36.29,
-        "current_price": 333.16,
-        "current_rsi": 48.51,
-        "macd_divergence": true,
-        "vol_ratio": 0.7723,
-        "vol_vs_avg20": 0.4905,
-        "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
-        "trough_low": 305.76001,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 346.2577,
-        "t1_target": 346.2577,
-        "t2_target": 363.5706,
-        "atr_for_trail": 8.7318,
-        "pct_upside": 3.9,
-        "pct_upside_t2": 9.1,
-        "confidence": 28,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.56,
-        "stop_loss": 309.8388,
-        "position_sizes": {
-          "0.5%": 7.1,
-          "1%": 14.3,
-          "2%": 28.6,
-          "stop_pct": 7.0
-        },
-        "ma50": 346.29,
-        "ma100": 385.0,
-        "ma200": 392.24,
-        "weekly_rsi": 40.4,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": {
-        "rating_label": "buy",
-        "rating_color": "#27ae60",
-        "analyst_count": 34,
-        "next_earnings": "1 Nov 2027",
-        "headlines": [
-          "Vertiv's Best Bounce Argument Is Its Speeding Sales",
-          "Eaton Stock Isn't As Steady As Owners Think"
-        ],
-        "insider": "MIXED (11 buy, 9 sell)"
-      },
-      "ai_analysis": null
-    },
-    {
-      "ticker": "KGH.WA",
-      "group": "GPW",
-      "tier_report": "HIDDEN",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-11-03",
-        "price_prev": 275.35,
-        "rsi_prev": 28.65,
-        "date_last": "2026-12-15",
-        "price_last": 225.8,
-        "rsi_last": 32.48,
-        "current_price": 238.0,
-        "current_rsi": 43.15,
-        "macd_divergence": false,
-        "vol_ratio": 1.0198,
-        "vol_vs_avg20": 1.0169,
-        "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
-        "trough_low": 224.4499969482422,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 247.3,
-        "t1_target": 247.3,
-        "t2_target": 259.665,
-        "atr_for_trail": 6.2,
-        "pct_upside": 3.9,
-        "pct_upside_t2": 9.1,
-        "confidence": 21,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.59,
-        "stop_loss": 222.2825,
-        "position_sizes": {
-          "0.5%": 7.6,
-          "1%": 15.1,
-          "2%": 30.3,
-          "stop_pct": 6.6
-        },
-        "ma50": 266.0,
-        "ma100": 305.92,
-        "ma200": 312.69,
-        "weekly_rsi": 33.3,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": null,
-      "ai_analysis": null
-    },
-    {
-      "ticker": "WPL.WA",
-      "group": "GPW",
-      "tier_report": "HIDDEN",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-11-25",
-        "price_prev": 50.3,
-        "rsi_prev": 22.5,
-        "date_last": "2026-12-14",
-        "price_last": 48.5,
-        "rsi_last": 27.26,
-        "current_price": 50.8,
-        "current_rsi": 43.83,
-        "macd_divergence": false,
-        "vol_ratio": 2.0389,
-        "vol_vs_avg20": 2.0097,
-        "candle_pattern": "Bearish close (zamkniecie blisko dolka sesji — slaby sygnał)",
-        "trough_low": 48.29999923706055,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 52.975,
-        "t1_target": 52.975,
-        "t2_target": 55.6238,
-        "atr_for_trail": 1.45,
-        "pct_upside": 4.3,
-        "pct_upside_t2": 9.5,
-        "confidence": 10,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.73,
-        "stop_loss": 47.8071,
-        "position_sizes": {
-          "0.5%": 8.5,
-          "1%": 17.0,
-          "2%": 33.9,
-          "stop_pct": 5.9
-        },
-        "ma50": 53.71,
-        "ma100": 57.16,
-        "ma200": 57.36,
-        "weekly_rsi": 35.3,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": null,
-      "ai_analysis": null
-    },
-    {
-      "ticker": "SOL/USD",
-      "group": "Krypto",
-      "tier_report": "HIDDEN",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-12-05",
-        "price_prev": 56.63,
-        "rsi_prev": 19.55,
-        "date_last": "2026-12-16",
-        "price_last": 54.21,
-        "rsi_last": 27.76,
-        "current_price": 59.58,
-        "current_rsi": 44.72,
-        "macd_divergence": false,
-        "vol_ratio": null,
-        "vol_vs_avg20": null,
-        "candle_pattern": "Neutral (zamkniecie w srodku zakresu)",
-        "trough_low": 52.97,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 62.36,
-        "t1_target": 62.36,
-        "t2_target": 68.2757,
-        "atr_for_trail": 2.8986,
-        "pct_upside": 4.7,
-        "pct_upside_t2": 14.6,
-        "confidence": 34,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 0.67,
-        "stop_loss": 55.4094,
-        "position_sizes": {
-          "0.5%": 7.1,
-          "1%": 14.3,
-          "2%": 28.6,
-          "stop_pct": 7.0
-        },
-        "ma50": 65.1,
-        "ma100": 85.6,
-        "ma200": 84.86,
-        "weekly_rsi": 33.3,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": null,
-      "ai_analysis": null
-    },
-    {
-      "ticker": "XRP/USD",
-      "group": "Krypto",
-      "tier_report": "HIDDEN",
-      "tier_journal": "T3",
-      "divergence": {
-        "date_prev": "2026-12-04",
-        "price_prev": 0.7356,
-        "rsi_prev": 17.1,
-        "date_last": "2026-12-16",
-        "price_last": 0.7336,
-        "rsi_last": 27.48,
-        "current_price": 0.7523,
-        "current_rsi": 38.66,
-        "macd_divergence": false,
-        "vol_ratio": null,
-        "vol_vs_avg20": null,
-        "candle_pattern": "Neutral (zamkniecie w srodku zakresu)",
-        "trough_low": 0.7152,
-        "confirmed": true
-      },
-      "estimate": {
-        "target_price": 0.805,
-        "t1_target": 0.805,
-        "t2_target": 0.8577,
-        "atr_for_trail": 0.0351,
-        "pct_upside": 7.0,
-        "pct_upside_t2": 14.0,
-        "confidence": 38,
-        "conf_label": "weak",
-        "conf_color": "#c0392b",
-        "rr_ratio": 1.0,
-        "stop_loss": 0.6996,
-        "position_sizes": {
-          "0.5%": 7.1,
-          "1%": 14.3,
-          "2%": 28.6,
-          "stop_pct": 7.0
-        },
-        "ma50": 0.86,
-        "ma100": 1.11,
-        "ma200": 1.15,
-        "weekly_rsi": 29.9,
-        "weekly_rsi_down": false,
-        "earnings_warning": false,
-        "analyst_conflict": false
-      },
-      "fundamentals": null,
-      "ai_analysis": null
     }
   ],
   "claude_analysis": {
-    "markdown": "# Analiza Swing Trade — 30.12.2026\n\n---\n\n## CZĘŚĆ 1: Weryfikacja top 3 sygnałów\n\n### 1.1 Kontekst rynkowy\n\nVIX na 15.55 — rynek spokojny, brak paniki. SPY i QQQ z RSI ~56 — neutralne, bez wykupienia ani wyprzedania. Market Breadth 50% — strefa neutralna, sygnały bycze są selektywne, ale nie alarmowe. Makro niepokojące: ataki Huti na Arabię Saudyjską, napięcia na Kubie po uderzeniach USA, 10Y Treasury na 5.06% (wysoko — drogi pieniądz dusi wyceny). **Warunki dopuszczają selektywne pozycje long, ale nie jest to środowisko \"kupuj wszystko\" — wymagana selekcja.**\n\n---\n\n### 1.2 Ocena każdego sygnału\n\n#### [1] NVDA — **NIEGRYWALNY**\n\n**Za:**\n- Wolumen 2. dołka niższy o 52% (vol_ratio ~0.48) — silne wyczerpanie sprzedających ✅\n- Potwierdzenie: TAK — bar po dołku zamknął wyżej ✅\n- Analitycy: 71 rekomendacji \"buy\" ✅\n- RSI dołka 1 = 14.45 — ekstremalna wyprzedaż historycznie wysokie WR ✅\n\n**Przeciw:**\n- MA50 = 164.22, cena 140.11 — cena jest **14.7% poniżej MA50** (średnia 50-sesyjna), MA100 = 193.65 (-27.6%) — cena głęboko w trendzie spadkowym ❌\n- Weekly RSI = 36.1 — słaby/neutralny, trend tygodniowy bez potwierdzenia ❌\n- Insider: 14 sprzedaży vs 6 kupna — smart money wychodzi ❌\n- Swieca 2. dołka: **Bearish close** — brak byczego odrzucenia ❌\n- R:R = 0.86 — poniżej akceptowalnego minimum 1.5 ❌\n- RSI obecny 46 — daleko od strefy wyprzedanej, korekta może kontynuować ❌\n- Cel +6%, stop -7% — asymetria odwrócona na niekorzyść ❌\n\n**Decyzja:** Zbyt wiele czerwonych flag. Insiderzy sprzedają agresywnie, cena 28% poniżej MA100, R:R poniżej 0.9. Dynam jest technicznie interesująca, ale to pułapka niedźwiedzia dopóki nie wróci powyżej MA50 (~164). **Nie gramy.**\n\n---\n\n#### [2] GOOGL — **NIEGRYWALNY**\n\n**Za:**\n- Wolumen 2. dołka niższy o 48% — wyczerpanie sprzedających ✅\n- Insider: **17 kupna vs 0 sprzedaży** — bardzo mocny sygnał smart money ✅\n- Potwierdzenie: TAK ✅\n- Wyniki dopiero 26 Oct 2027 — brak ryzyka binarnego w oknie swing ✅\n- Weekly RSI = 42.2 — neutralny, nie negatywny ✅\n\n**Przeciw:**\n- R:R = **0.51** — katastrofalnie niskie, ryzyko ~7% dla zysku ~3.6% ❌\n- Swieca 2. dołka: Bearish close ❌\n- Siła sygnału: 48/100 — klasyfikacja \"weak\" ❌\n- Cena blisko MA50 (290.34) ale RSI 50 — brak strefy wyprzedania ❌\n- MA100 = 317.46 — 10% nad głową, opór strukturalny ❌\n\n**Decyzja:** Insiderzy kupują — to pozytywne i wrócimy do GOOGL w sekcji 4. Ale **jako swing trade R:R = 0.51 jest nie do przyjęcia**. Cel za blisko, stop za daleko. Sygnał słaby (48/100). **Nie gramy tego setupu.**\n\n---\n\n#### [3] INTU — **NIEGRYWALNY**\n\n**Za:**\n- Wolumen 2. dołka niższy o 47% ✅\n- Swieca 2. dołka: **Bullish close** — jedyna bycza świeca wśród trzech sygnałów ✅\n- Potwierdzenie: TAK ✅\n- PEG = 0.8 — atrakcyjne fundamentalnie ✅\n\n**Przeciw:**\n- MACD: **NIE** — brak potwierdzenia momentu (wskaźnik trendu/dynamiki) ❌\n- R:R = **0.4** — najgorszy ze wszystkich trzech ❌\n- MA50 = 305.79 (-9.1%), MA100 = 313.4 (-11.1%) — cena głęboko pod obiema średnimi ❌\n- Weekly RSI = 39.0 — słaby/neutralny ❌\n- Insider: **20 sprzedaży vs 0 kupna** — masowe wyjście insiderów, CFO sprzedał 97% udziałów ❌\n- Analitycy: \"hold\" (40) — brak entuzjazmu profesjonalistów ❌\n- Nagłówki: \"Najgorszy rok od 1996\", \"SaaSpocalypse\" ❌\n\n**Decyzja:** CFO sprzedał 97% udziałów — to jeden z najsilniejszych negatywnych sygnałów insider. R:R=0.4 dyskwalifikuje setup bez dalszej analizy. **Zdecydowanie nie gramy.**\n\n---\n\n**Podsumowanie sekcji 1:** Żaden z trzech sygnałów nie nadaje się do gry jako swing trade — R:R wszystkich trzech jest poniżej 1.0 (0.4–0.86), co samo w sobie dyskwalifikuje. Dodatkowo dominuje sprzedaż insiderów. **0 z 3 sygnałów warto zagrać.**\n\n---\n\n## CZĘŚĆ 2: Niezależne rekomendacje swing trade\n\n### Analiza dostępnych setupów\n\nPrzeglądam ETF-y pod kątem najlepszych setupów:\n\n- **XLC** (komunikacja): RSI 66.1, +8.4% nad MA50 — **za gorący, nie wchodzę przy RSI > 65**\n- **ITA** (obronność): RSI 61.5, +6.3% nad MA50, momentum potwierdzone makro (Cuba, Huti, Jemen, Korea Płd.) — **interesujący, ale RSI bliski limitu**\n- **XLRE** (nieruchomości): RSI 65.6 — za gorący\n- **XLI** (przemysł): RSI 57.5, **+1.9% nad MA50** — powyżej MA50, umiarkowany RSI, siła relatywna\n- **XLU** (utilities): RSI 56.1, +1.0% nad MA50 — defensywna, stabilna\n- **GLD** (złoto): RSI 40.1, -6.2% pod MA50 — Gold na 3561, napięcia geopolityczne, RSI w strefie kupna... ale poniżej MA50, trend krótkoterminowy słaby\n- **BTC/USD**: Fear & Greed = 10 (Extreme Fear), cena 48282, transakcje +18% w 30d\n\nWybieram **3 setupy** z różnym profilem ryzyka:\n\n---\n\n```\nTICKER: ITA\nKIERUNEK: Long\nTEZA: Sektor obronny z silnym momentum (+6.1% w 20 dni, RSI 61.5) potwierdzonym \nmakro — ataki Huti na Arabię Saudyjską, operacje USA na Kubie, Korea Płd. \nrozszerza misję morską przy Hormuz. Cena powyżej MA50, trend wzrostowy intakty.\nENTRY: 75.52 (cena z raportu, obecna)\nSTOP LOSS: 71.06 (MA50 jako naturalne wsparcie — 5.9% poniżej entry)\nTARGET 1: 82.00 (ekstrapolacja momentum +6% od entry, R:R ~1.5)\nPOZYCJA: 17% portfela (1% ryzyko / 5.9% stop)\nHORYZONT: 10-14 dni\nRYZYKA: De-eskalacja geopolityczna mogłaby wyciąć momentum; RSI 61.5 \nbliskie strefy \"gorącego\" rynku; ewentualny pullback przed dalszym wzrostem\nPEWNOSC: Średnia\n```\n\n---\n\n```\nTICKER: XLI\nKIERUNEK: Long\nTEZA: Sektor przemysłowy jedyny z ETF z ceną POWYŻEJ MA50 (+1.9%) przy umiarkowanym \nRSI 57.5 i dodatnim 20-dniowym zwrocie (+1.6%). W środowisku napięć \ngeopolitycznych (konflikty, remilitaryzacja) przemysł i produkcja zbrojeniowa \nzyskują. Czysty uptrend bez wykupienia.\nENTRY: 169.66 (cena z raportu)\nSTOP LOSS: 165.00 (poniżej MA50 = 166.42, bufor 2.7% — stop -2.8% od entry)\nTARGET 1: 177.00 (cel +4.3% od entry, opór techniczny, R:R ~1.5)\nPOZYCJA: 36% portfela (1% ryzyko / 2.8% stop) — redukuj do 20% jeśli \nchcesz ograniczyć ekspozycję\nHORYZONT: 7-14 dni\nRYZYKI: Mały stop — podatny na dzienny szum cenowy; ewentualne pogorszenie \nBreadth (obecnie 50%) osłabi sygnał; dane makro o inflacji mogą uderzyć w \nwyceny przemysłu\nPEWNOSC: Średnia\n```\n\n---\n\n```\nTICKER: BTC/USD\nKIERUNEK: Long\nTEZA: Fear & Greed Index na poziomie 10 — Extreme Fear — historycznie jeden \nz najlepszych momentów akumulacji BTC. Liczba transakcji dziennie wzrosła o +18% \nw ostatnich 30 dniach (rosnąca adopcja/aktywność sieci). Cena 48282 — \nspekulacyjny setup kontrariański (granie pod prąd nastrojów rynkowych).\nENTRY: 48282 (cena z raportu)\nSTOP LOSS: 44000 (kluczowe wsparcie psychologiczne, -8.9% od entry)\nTARGET 1: 56000 (następny opór strukturalny, +16% od entry, R:R ~1.8)\nPOZYCJA: 11% portfela (1% ryzyko / 8.9% stop)\nHORYZONT: 10-21 dni\nRYZYKI: Makro negatywne dla ryzykownych aktywów (5.06% 10Y), możliwy dalszy \nspadek do 40k+; korelacja z nastrojami rynkowymi; brak katalizatora spot; \nF&G może zostać na Extreme Fear tygodniami\nPEWNOSC: Spekulacyjna\n```\n\n---\n\n## CZĘŚĆ 3: Tabela danych strukturyzowanych\n\n```\nTABELA_REKOMENDACJI:\nTICKER | KIERUNEK | ENTRY | STOP | TARGET1 | RR | PEWNOSC | TEZA\nITA | Long | 75.52 | 71.06 | 82.00 | 1.5 | Srednia | Momentum obronny, makro geopolityczne wspiera\nXLI | Long | 169.66 | 165.00 | 177.00 | 1.5 | Srednia | Ponad MA50, umiarkowany RSI, przemysl w uptrendzie\nBTC/USD | Long | 48282 | 44000 | 56000 | 1.8 | Spekulacyjna | Extreme Fear + TX +18%, akumulacja kontrarianska\n---KONIEC_TABELI---\n```\n\n---\n\n## CZĘŚĆ 4: Fundamentalne okazje — komentarz long-term\n\n**ADBE — OKAZJA:**\nAdobe to jeden z najsilniejszych moatów w software — dominacja w narzędziach kreatywnych (Photoshop, Premiere, Acrobat) z ROE 62%, marżą FCF 38% i wzrostem przychodów +12%. Główne ryzyko na 1-2 lata to presja ze strony narzędzi AI (Canva, Figma, generatywne modele obrazu), które obniżają barierę wejścia dla amatorów i mogą erodować licencje Creative Cloud. Przecena 42% od szczytu przy P/E = 11.1 i PEG = 1.2 to historycznie atrakcyjny punkt wejścia dla inwestora 7+ lat — Adobe ma zasoby, żeby zintegrować AI we własnych produktach i obronić pozycję.\n\n---\n\n**INTU — CZEKAJ:**\nIntuit posiada realny moat poprzez efekt sieci i lock-in w ekosystemie TurboTax/QuickBooks/Credit Karma — użytkownicy rzadko migrują, a dane finansowe klientów są trudne do przeniesienia. Główne ryzyko to ekspansja IRS na bezpłatne narzędzia podatkowe (IRS Free File) oraz presja AI na automatyzację księgowości, co mogłoby podważyć propozycję wartości QuickBooks dla małych firm. Mimo atrakcyjnego PEG = 0.8 i FCF margin 40%, alarm stanowi masowa sprzedaż insiderów (20 sell vs 0 buy, CFO sprzedał 97%) — przed zakupem wolę poczekać na stabilizację tej sprzedaży lub kwartał wyników potwierdzający utrzymanie wzrostu.\n\n---\n\n**NVDA — OKAZJA:**\nNvidia ma najszerszy moat w AI hardware — ekosystem CUDA (platforma programistyczna dla kart graficznych) jest praktycznie nie do zastąpienia w krótkim terminie, co potwierdza ROE 107% i wzrost przychodów +93% rok do roku. Główne ryzyko na 1-2 lata to eskalacja ograniczeń eksportowych chip do Chin oraz rosnąca konkurencja własnych układów od Google (TPU), Amazon (Trainium) i AMD — co może wyhamować dynamikę wzrostu, ale raczej nie zatrzyma jej całkowicie. Przecena 42% przy PEG = 0.1 (ekstremalnie tanie względem wzrostu) i P/E = 15 to historycznie rzadka okazja — dla inwestora 7+ lat NVDA przy 140 to potencjalnie jeden z najlepszych punktów wejścia tej dekady, mimo krótkoterminowej sprzedaży insiderów (która w NVDA często wynika z planów 10b5-1, nie z ucieczki).\n\n---\n\n**ORCL — CZEKAJ:**\nOracle buduje solidny moat w cloud infrastrukturze dla AI (OCI) i ma rosnącą przewagę w bazach danych dla korporacji, szczególnie po przejęciu Cerner w healthcare cloud — wzrost +28% i FCF margin 22% to solidne fundamenty. Głównym ryzykiem jest wysoki D/E = 1.79 (dług prawie 2x kapitał własny) w środowisku 10Y na 5.06% — refinansowanie długu będzie kosztowne i może ograniczyć inwestycje. Przecena 54% jest atrakcyjna przy P/E = 20.8 i PEG = 1.8, ale wolałbym poczekać na klarowność w kwestii long-term kontraktów OCI (kilka dużych klientów odpowiada za nieproporcjonalną część wzrostu) — ryzyko koncentracji przychodów.\n\n---\n\n**GOOGL — OKAZJA:**\nGoogle posiada jeden z najtrwalszych moatów na świecie: monopol w wyszukiwaniu (91% globalny udział), dominacja w reklamie cyfrowej, YouTube i ekosystem Android — ROE 43%, wzrost +22%, FCF margin 18% potwierdzają zdrowy biznes. Główne ryzyko to rozpad modelu wyszukiwania pod presją AI — ChatGPT i Perplexity zaczęły odbierać zapytania, a Department of Justice (DOJ) prowadzi postępowanie antymonopolowe, które może wymusić zbycie części biznesu (Android lub Chrome). Niemniej P/E = 15 i PEG = 0.2 przy takim profilu wzrostu to wyraźna niedowartościowanie — fakt, że insiderzy kupują masowo (17 buy vs 0 sell) daje dodatkowy sygnał, że zarząd widzi wartość; dla inwestora 7+ lat to solidna okazja.\n\n---\n\n*Powyższe treści mają wyłącznie charakter edukacyjny i informacyjny — stanowią analizę techniczną, a nie rekomendację inwestycyjną. Inwestowanie wiąże się z ryzykiem utraty kapitału. Każdą decyzję inwestycyjną podejmuj samodzielnie lub konsultuj z licencjonowanym doradcą finansowym.*",
+    "markdown": "# Analiza Swing Trade — 02.01.2027\n\n---\n\n## CZĘŚĆ 1: Weryfikacja sygnałów RSI Dywergencji\n\n### 1.1 Kontekst rynkowy\n\nVIX na poziomie 17.69 sugeruje spokój, ale to złudne — nagłówki makro krzyczą \"eskalacja\": USA i Izrael uderzają w Iran, UK ewakuuje dyplomatów, rynek stoi przed ryzykiem geopolitycznym klasy \"czarny łabędź\". **Market Breadth (szerokość rynku — % spółek powyżej MA50) wynosi zaledwie 36%**, co klasyfikuje rynek jako **BEARISH** — sygnały bycze zawodzą statystycznie częściej niż potwierdzają. SPY i QQQ z RSI ~49-50 są neutralne, ale większość sektorów jest poniżej MA50. **Wniosek: nie jest to moment na agresywne długie pozycje. Selektywność i ostrożność obowiązkowa.**\n\n---\n\n### 1.2 Ocena sygnałów\n\n#### [1] NKE — **NIEGRYWALNY**\n\n**Za:**\n- Dywergencja bycza RSI potwierdzona: cena niżej (32.92 → 31.75), RSI wyżej (31.57 → 34.18) ✓\n- Potwierdzenie: TAK — bar po dołku zamknął wyżej (+5pp WR historycznie) ✓\n- Insiderzy kupują: 14 buy vs 6 sell — smart money po stronie byczej ✓\n- RSI < 40 — obszar wyprzedania ✓\n\n**Przeciw:**\n- **Wolumen 2. dołka WYŻSZY 2.30x** — klasyczny paniczny dumping, brak wyczerpania podaży. To najważniejszy sygnał ostrzegawczy.\n- Cena oddalona od MA50 o **-9.6%** i MA100 o **-11.4%** — brak pobliskiego wsparcia techniczne (poziom, gdzie popyt historycznie wchodzi)\n- Weekly RSI 36.6 — tygodniowy trend nadal słaby/neutralny, brak potwierdzenia z wyższego interwału\n- Siła sygnału: **6/100** — skaner sam ocenia ten setup jako ekstremalnie słaby\n- MACD (wskaźnik momentum) bez potwierdzenia\n- NKE to **najgorszy stock Dow 30 w 2026** — fundamentalny weak hand\n- Swieca 2. dołka: Bearish close — sprzedawcy dominowali na zamknięciu\n- R:R 1.26x — poniżej minimalnego progu 1.5x dla akceptowalnego trade'u\n- Breadth 36% — środowisko rynkowe działa przeciwko sygnałowi\n\n**Decyzja:** Nie grać. Wolumen 2.30x na 2. dołku dyskwalifikuje setup w pierwszej kolejności. Reszta wskaźników tylko potwierdza \"nie\". Jedynym plusem są insiderzy — ale to sygnał długoterminowy, nie swing.\n\n---\n\n**Podsumowanie sekcji 1:** Z 1 dostępnego sygnału — **0 warte zagrania**. Jedyny setup (NKE) ma krytycznie słabe wolumenowe potwierdzenie i tragiczny kontekst techniczny. Breadth 36% + eskalacja geopolityczna = nie ma co szukać pozytywów na siłę.\n\n---\n\n## CZĘŚĆ 2: Niezależne rekomendacje Swing Trade\n\n### Analiza warunków\n\nSytuacja geopolityczna (uderzenia USA+Izrael na Iran) w połączeniu z Breadth 36% i 10Y Treasury 5.20% tworzy specyficzny układ:\n\n- **Ropa/energia** — konflikty na Bliskim Wschodzie historycznie windują ceny ropy\n- **Obronność** — bezpośrednie uderzenia militarne = natychmiastowy impuls dla sektora\n- **Złoto** — strach geopolityczny + treasury yield 5.2% to dwie przeciwstawne siły; RSI GLD 40.8 = znormalizowane, ale sytuacja może zmienić kierunek\n- **Krypto** — Fear & Greed 12 (Extreme Fear), hash rate +18.1% 30d = zdrowa sieć, historycznie dobry moment akumulacji\n\nSprawdzam dostępne ETF-y pod kątem setupów:\n\n| ETF | RSI | vs MA50 | 20d | Ocena |\n|-----|-----|---------|-----|-------|\n| XLE | 55.9 | -0.4% | -0.1% | ✅ Blisko MA50, mocny relatywnie |\n| ITA | 52.0 | +2.9% | -0.4% | ✅ Powyżej MA50, momentum obronne |\n| XLC | 55.9 | +5.3% | +4.9% | ⚠️ RSI ok, ale +4.9% = rozgrzany |\n| TLT | 27.7 | -3.7% | -2.6% | ✅ Wyprzedany mocno, RSI < 30 |\n| GLD | 40.8 | -5.9% | -4.6% | ✅ Pullback w złocie, geopolityka wspiera |\n\n---\n\n### Rekomendacja #1\n\n```\nTICKER: XLE\nKIERUNEK: Long\nTEZA: Sektor energetyczny (XLE = ETF na spółki naftowe USA) jako \n      bezpośredni beneficjent eskalacji USA+Izrael vs Iran. \n      Cieśnina Ormuz + ryzyko zakłóceń dostaw ropy = presja \n      na wzrost cen surowca. XLE zaledwie -0.4% od MA50, \n      RSI 55.9 — nie wykupiony, trend relatywny silny vs SPY.\nENTRY: 62.74\nSTOP LOSS: 60.40 (3.7% poniżej entry — poniżej lokalnego wsparcia)\nTARGET 1: 66.80 (cel: opór +6.5% | R:R: 1.75x)\nPOZYCJA: ~27% portfela przy ryzyku 1% (1% / 3.7% stop)\nHORYZONT: 7-14 dni (swing na eskalacji geopolitycznej)\nRYZYKA: Nagłe zawieszenie broni / de-eskalacja dyplomatyczna = \n        natychmiastowy odwrót. Rynek USA zamknięty na początku \n        — luka otwarcia może być niekorzystna. Breadth 36% \n        oznacza słabe tło rynkowe.\nPEWNOSC: Średnia\n```\n\n---\n\n### Rekomendacja #2\n\n```\nTICKER: ITA\nKIERUNEK: Long\nTEZA: ITA (ETF obronności USA — Lockheed, RTX, Northrop, General \n      Dynamics) to klasyczny beneficjent eskalacji militarnej. \n      Bezpośrednie uderzenia USA na Iran = kontrakty zbrojeniowe, \n      wzmożone zamówienia. ITA powyżej MA50 (+2.9%) przy RSI 52 \n      — zdrowy setup bez wykupienia. Relatywnie jeden z \n      najmocniejszych sektorów w obecnym środowisku.\nENTRY: 73.43\nSTOP LOSS: 70.50 (4.0% poniżej entry — pod MA50 71.37)\nTARGET 1: 78.00 (cel: +6.2% | R:R: 1.55x)\nPOZYCJA: ~25% portfela przy ryzyku 1% (1% / 4.0% stop)\nHORYZONT: 7-14 dni\nRYZYKA: Deeskalacja geopolityczna lub odwrót Trumpa = \n        sektor traci impuls. Szeroki rynek słaby (Breadth 36%) \n        może \"zaciągnąć\" w dół nawet mocniejsze sektory. \n        Wolumen 0.9x — brak silnego potwierdzenia instytucjami.\nPEWNOSC: Średnia\n```\n\n---\n\n### Rekomendacja #3\n\n```\nTICKER: BTC/USD\nKIERUNEK: Long\nTEZA: Fear & Greed Index 12 = Extreme Fear — historycznie jeden \n      z najlepszych momentów akumulacji BTC. Hash rate +18.1% \n      w ciągu 30 dni = sieć Bitcoin technicznie zdrowa i rośnie. \n      Cena: 58.21 SOL/USD... \n      \n      [KOREKTA: BTC/USD nie ma ceny w raporcie. \n      Spośród dostępnych krypto: ETH/USD: 1551.96]\n\nTICKER: ETH/USD\nKIERUNEK: Long\nTEZA: Extreme Fear (12) historycznie = kapitulacja słabych rąk \n      i dobry punkt wejścia. Hash rate BTC +18.1% = zdrowe \n      fundamenty całego rynku krypto. ETH na poziomie 1551.96 \n      — deep pullback. Wysoka korelacja z BTC w fazach odreagowania.\nENTRY: 1551.96\nSTOP LOSS: 1420.00 (8.5% poniżej entry — poniżej round number support)\nTARGET 1: 1800.00 (cel: +16.0% | R:R: 1.88x)\nPOZYCJA: ~12% portfela przy ryzyku 1% (1% / 8.5% stop — \n          mniejsza pozycja z uwagi na volatility krypto)\nHORYZONT: 10-14 dni\nRYZYKA: Krypto wrażliwe na \"risk-off\" w geopolityce — eskalacja \n        może paradoksalnie pogłębić strach i spadki. Extreme Fear \n        może przejść w \"kapituluję\" przy kolejnej fali wyprzedaży. \n        Brak ceny BTC w raporcie = szacowanie na podstawie ETH.\nPEWNOSC: Spekulacyjna\n```\n\n---\n\n> ⚠️ **Uwaga na kontekst:** Wszystkie 3 rekomendacje działają w środowisku Breadth 36% — to poniżej progu \"silnego ostrzeżenia\" (30%) ale wciąż strefy ryzyka. Rozmiar pozycji trzymaj w dolnej granicy sugerowanych wartości. Geopolityka może zmienić kierunek w ciągu jednej nocy.\n\n---\n\n## CZĘŚĆ 3: Tabela danych strukturyzowanych\n\n```\nTABELA_REKOMENDACJI:\nTICKER | KIERUNEK | ENTRY | STOP | TARGET1 | RR | PEWNOSC | TEZA\nXLE | Long | 62.74 | 60.40 | 66.80 | 1.7 | Srednia | Energia na eskalacji Iran — XLE blisko MA50, RSI ok\nITA | Long | 73.43 | 70.50 | 78.00 | 1.6 | Srednia | Obronnosc beneficjentem uderzen USA+Izrael vs Iran\nETH/USD | Long | 1551.96 | 1420.00 | 1800.00 | 1.9 | Spekulacyjna | Extreme Fear 12 + hash rate +18% = akumulacja krypto\n---KONIEC_TABELI---\n```\n\n---\n\n## CZĘŚĆ 4: Fundamentalne okazje — komentarz long-term\n\n**ADBE — OKAZJA**: Adobe ma jeden z najsilniejszych moatów (przewag konkurencyjnych) w sektorze software — ekosystem Creative Cloud z lock-in efektem (użytkownicy nie odchodzą bo koszt zmiany jest wysoki), marża brutto 89% i ROE 62% to klasa światowa. Główne ryzyko to AI — generatywne narzędzia (Midjourney, ChatGPT-image) podważają potrzebę płatnych subskrypcji Adobe, szczególnie u amatorów. Przy P/E 10.8 i PEG 1.1 po 43% przecenie wycena jest atrakcyjna na 7+ lat, ale insiderzy sprzedają (16 vs 4) — warto poczekać na stabilizację sprzedaży insiderskiej lub wyraźny sygnał techniczny.\n\n**INTU — OKAZJA**: Intuit (TurboTax, QuickBooks, Credit Karma) ma silny moat oparty na danych podatkowych i nawyku użytkowników — 40% marża FCF i wzrost EPS z 7.27 do 16.48 w 5 lat mówi samo za siebie. Główne ryzyko: IRS rozważa darmowe narzędzie do rozliczeń podatkowych (bezpośrednia konkurencja dla TurboTax) — to ryzyko strukturalne, nie cykliczne. Wycena P/E 15 przy 59% przecenie jest kusząca, ale zerowe zakupy insiderskie (20 sprzedaży, 0 kupna) to czerwona flaga — insiderzy nie wierzą w krótkoterminowe odbicie.\n\n**NVDA — OKAZJA**: NVIDIA ma dominujący moat w AI chipach (CUDA ecosystem — platforma programistyczna, od której uzależnione są wszystkie modele AI) — przejście na inne chipy to wieloletni projekt dla każdej firmy. ROE 107%, wzrost przychodów +93%, PEG 0.1 przy P/E 14.3 po 45% przecenie to fundamentalnie bardzo atrakcyjne. Ryzyko: chińskie embargo, konkuencja AMD/Intel/custom chips (Apple, Google, Amazon) — ale na 7+ lat NVDA pozostaje kluczowym beneficjentem ery AI i jest to klasyczna okazja zakupowa dla długoterminowego inwestora mimo sprzedaży insiderskiej (typowej przy tej skali wzrostu wycen).\n\n**ORCL — CZEKAJ**: Oracle buduje silny moat w cloud infrastrukturze dla AI (kontrakty z OpenAI, Cohere) i ma 28% wzrost przychodów — to imponujące jak na firmę w tym wieku. Główne ryzyko to dług (D/E 1.79 przy stopach 5.2% to kosztowne) oraz konkurencja AWS/Azure/GCP, które mają głębsze kieszenie. Przy 56% przecenie i P/E 19.6 wycena jest rozsądna, ale wysoki dług w środowisku wysokich stóp to realne zagrożenie dla marż — poczekaj na sygnał obniżek stóp lub dalszy dowód na skalowanie kontraktów AI.\n\n**GOOGL — OKAZJA**: Alphabet ma wielowarstwowy moat — wyszukiwarka (90%+ udział), YouTube, Android, Google Cloud — żadna pojedyncza firma nie zagraża wszystkim naraz. Wzrost 22% przy P/E 14.7 i PEG 0.2 to jedna z najtańszych megacap spółek tech na rynku. Ryzyko: regulacje antymonopolowe (DOJ prowadzi postępowania w USA i EU) mogą wymusić podział biznesu — to realne ryzyko strukturalne, ale rozciągnięte w czasie. Insiderzy kupują (17 vs 0 sprzedaży) — to silny sygnał od smart money; przy 31% przecenie GOOGL wygląda jak solidna okazja na 7+ lat.\n\n---\n\n*⚠️ Zastrzeżenie: Powyższa analiza ma charakter wyłącznie edukacyjny i informacyjny. Nie stanowi rekomendacji inwestycyjnej w rozumieniu polskiego prawa. Inwestowanie wiąże się z ryzykiem utraty kapitału. Decyzje inwestycyjne podejmujesz wyłącznie na własną odpowiedzialność. Dane pochodzą z raportu z 02.01.2027 — przed podjęciem decyzji zweryfikuj aktualne ceny rynkowe.*",
     "recommendations": [
+      {
+        "ticker": "XLE",
+        "direction": "Long",
+        "entry": "62.74",
+        "stop": "60.40",
+        "target": "66.80",
+        "rr": "1.7",
+        "confidence": "Srednia",
+        "teza": "Energia na eskalacji Iran — XLE blisko MA50, RSI ok"
+      },
       {
         "ticker": "ITA",
         "direction": "Long",
-        "entry": "75.52",
-        "stop": "71.06",
-        "target": "82.00",
-        "rr": "1.5",
+        "entry": "73.43",
+        "stop": "70.50",
+        "target": "78.00",
+        "rr": "1.6",
         "confidence": "Srednia",
-        "teza": "Momentum obronny, makro geopolityczne wspiera"
+        "teza": "Obronnosc beneficjentem uderzen USA+Izrael vs Iran"
       },
       {
-        "ticker": "XLI",
+        "ticker": "ETH/USD",
         "direction": "Long",
-        "entry": "169.66",
-        "stop": "165.00",
-        "target": "177.00",
-        "rr": "1.5",
-        "confidence": "Srednia",
-        "teza": "Ponad MA50, umiarkowany RSI, przemysl w uptrendzie"
-      },
-      {
-        "ticker": "BTC/USD",
-        "direction": "Long",
-        "entry": "48282",
-        "stop": "44000",
-        "target": "56000",
-        "rr": "1.8",
+        "entry": "1551.96",
+        "stop": "1420.00",
+        "target": "1800.00",
+        "rr": "1.9",
         "confidence": "Spekulacyjna",
-        "teza": "Extreme Fear + TX +18%, akumulacja kontrarianska"
+        "teza": "Extreme Fear 12 + hash rate +18% = akumulacja krypto"
       }
     ]
   },
@@ -627,18 +121,18 @@
     {
       "score": 93,
       "details": [
-        "Przecena 42% od szczytu (+20)",
+        "Przecena 43% od szczytu (+20)",
         "EPS 4/4 lat wzrost, CAGR +16% (+20)",
         "ROE 62% (+15)",
         "FCF margin 38% (sr. 39%) (+15)",
         "Rev growth 12% (+7)",
         "Gross margin 89% (+10)",
         "D/E 0.50 (+3)",
-        "PEG 1.2 (+3)"
+        "PEG 1.1 (+3)"
       ],
-      "discount_pct": 42.5,
+      "discount_pct": 42.7,
       "metrics": {
-        "pe": 11.0602,
+        "pe": 10.7907,
         "roe": 62.23,
         "rev_growth": 12.09,
         "eps_growth": 9.53,
@@ -646,12 +140,12 @@
         "net_margin": null,
         "de_ratio": 0.5009,
         "current_ratio": 0.8014,
-        "high_52w": 356.68,
+        "high_52w": 352.88,
         "low_52w": 190.12,
-        "high_52w_date": "2025-12-29",
-        "market_cap": 80661.7,
+        "high_52w_date": "2025-12-31",
+        "market_cap": 78696.24,
         "dividend_yield": null,
-        "beta": 1.490954,
+        "beta": 1.5025463,
         "eps_series": [
           18.2782,
           16.6979,
@@ -668,7 +162,7 @@
         ]
       },
       "ticker": "ADBE",
-      "current_price": 205.0099945,
+      "current_price": 202.2,
       "fund": {
         "rating_label": null,
         "rating_color": null,
@@ -690,9 +184,9 @@
         "D/E 0.38 (+4)",
         "PEG 0.8 (+5)"
       ],
-      "discount_pct": 59.1,
+      "discount_pct": 58.9,
       "metrics": {
-        "pe": 15.3168,
+        "pe": 15.047,
         "roe": 25.040000000000003,
         "rev_growth": 12.78,
         "eps_growth": 19.94,
@@ -700,12 +194,12 @@
         "net_margin": null,
         "de_ratio": 0.3796,
         "current_ratio": 1.445,
-        "high_52w": 678.57,
+        "high_52w": 669.8,
         "low_52w": 252.84,
-        "high_52w_date": "2025-12-29",
-        "market_cap": 73750.336,
+        "high_52w_date": "2025-12-31",
+        "market_cap": 72451.43,
         "dividend_yield": 0.63822,
-        "beta": 0.94992214,
+        "beta": 0.9421149,
         "eps_series": [
           16.4838,
           13.6714,
@@ -722,15 +216,15 @@
         ]
       },
       "ticker": "INTU",
-      "current_price": 277.85001,
+      "current_price": 274.98999,
       "fund": {
         "rating_label": "hold",
         "rating_color": "#d68910",
         "analyst_count": 40,
         "next_earnings": "18 Nov 2027",
         "headlines": [
-          "The SaaSpocalypse isn't over. It's just gone into stealth mode",
-          "Intuit Stock Is Having Its Worst Year Since 1996 as CFO Sells 97% of Shares"
+          "3 Software Stocks for Investors Seeking Lower AI Regulation Risk",
+          "Quality Cash Flow Formula - A Promising Start"
         ],
         "insider": "SELLING (20 sell vs 0 buy)"
       }
@@ -738,7 +232,7 @@
     {
       "score": 90,
       "details": [
-        "Przecena 42% od szczytu (+20)",
+        "Przecena 45% od szczytu (+20)",
         "EPS 3/4 lat wzrost, CAGR +89% (+10)",
         "ROE 107% (+15)",
         "FCF margin 45% (sr. 36%) (+15)",
@@ -747,9 +241,9 @@
         "D/E 0.12 (+5)",
         "PEG 0.1 (+5)"
       ],
-      "discount_pct": 42.4,
+      "discount_pct": 44.6,
       "metrics": {
-        "pe": 15.0467,
+        "pe": 14.3042,
         "roe": 106.67,
         "rev_growth": 93.33,
         "eps_growth": 130.51,
@@ -760,9 +254,9 @@
         "high_52w": 243.37,
         "low_52w": 118.25,
         "high_52w_date": "2026-10-06",
-        "market_cap": 3404400.2,
+        "market_cap": 3236400.2,
         "dividend_yield": 0.03349,
-        "beta": 2.374805,
+        "beta": 2.3936605,
         "eps_series": [
           4.8979,
           2.9382,
@@ -779,15 +273,15 @@
         ]
       },
       "ticker": "NVDA",
-      "current_price": 140.11,
+      "current_price": 134.85001,
       "fund": {
         "rating_label": "buy",
         "rating_color": "#27ae60",
         "analyst_count": 71,
         "next_earnings": "15 Nov 2027",
         "headlines": [
-          "Why NGL Energy Partners Stock Soared 12% Higher Today",
-          "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in..."
+          "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+          "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027"
         ],
         "insider": "SELLING (14 sell vs 6 buy)"
       }
@@ -795,18 +289,18 @@
     {
       "score": 87,
       "details": [
-        "Przecena 54% od szczytu (+20)",
+        "Przecena 56% od szczytu (+20)",
         "EPS 4/4 lat wzrost, CAGR +25% (+20)",
         "ROE 31% (+15)",
         "FCF margin 22% (sr. 23%) (+10)",
         "Rev growth 28% (+10)",
         "Gross margin 62% (+10)",
         "D/E 1.79 (+1)",
-        "PEG 1.8 (+1)"
+        "PEG 1.7 (+1)"
       ],
-      "discount_pct": 53.9,
+      "discount_pct": 55.6,
       "metrics": {
-        "pe": 20.8276,
+        "pe": 19.6474,
         "roe": 30.990000000000002,
         "rev_growth": 27.52,
         "eps_growth": 11.71,
@@ -817,9 +311,9 @@
         "high_52w": 250.25,
         "low_52w": 92.27,
         "high_52w_date": "2026-06-01",
-        "market_cap": 369544.3,
+        "market_cap": 348604.2,
         "dividend_yield": 1.37634,
-        "beta": 1.8628399,
+        "beta": 1.8574511,
         "eps_series": [
           5.8638,
           4.3416,
@@ -836,7 +330,7 @@
         ]
       },
       "ticker": "ORCL",
-      "current_price": 115.26,
+      "current_price": 111.040001,
       "fund": {
         "rating_label": null,
         "rating_color": null,
@@ -849,7 +343,7 @@
     {
       "score": 85,
       "details": [
-        "Przecena 30% od szczytu (+20)",
+        "Przecena 31% od szczytu (+20)",
         "EPS 3/4 lat wzrost, CAGR +18% (+10)",
         "ROE 43% (+15)",
         "FCF margin 18% (sr. 22%) (+10)",
@@ -858,9 +352,9 @@
         "D/E 0.18 (+5)",
         "PEG 0.2 (+5)"
       ],
-      "discount_pct": 30.1,
+      "discount_pct": 31.2,
       "metrics": {
-        "pe": 14.9553,
+        "pe": 14.6702,
         "roe": 42.620000000000005,
         "rev_growth": 22.21,
         "eps_growth": 91.92,
@@ -871,9 +365,9 @@
         "high_52w": 408.61,
         "low_52w": 259,
         "high_52w_date": "2026-05-18",
-        "market_cap": 3524874.2,
+        "market_cap": 3457687.5,
         "dividend_yield": null,
-        "beta": 1.2124758,
+        "beta": 1.2193756,
         "eps_series": [
           10.807,
           8.0435,
@@ -890,24 +384,24 @@
         ]
       },
       "ticker": "GOOGL",
-      "current_price": 285.54999,
+      "current_price": 281.25,
       "fund": {
         "rating_label": "buy",
         "rating_color": "#27ae60",
         "analyst_count": 68,
         "next_earnings": "26 Oct 2027",
         "headlines": [
-          "Why Fortinet Stock Was Up Today",
-          "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — ..."
+          "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges ...",
+          "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacemen..."
         ],
         "insider": "BUYING (17 buy vs 0 sell)"
       }
     }
   ],
   "performance": {
-    "live_summary": "T1: 11 sygnalow | WR 55% | avg +0.6% &nbsp;|&nbsp; T2: 16 sygnalow | WR 56% | avg +2.5% &nbsp;|&nbsp; Claude: 114 sygnalow | WR 51% | avg +0.2%",
+    "live_summary": "T1: 11 sygnalow | WR 55% | avg +0.6% &nbsp;|&nbsp; T2: 17 sygnalow | WR 59% | avg +2.5% &nbsp;|&nbsp; Claude: 121 sygnalow | WR 50% | avg +0.1%",
     "full_stats": {
-      "overall_resolved": 200,
+      "overall_resolved": 209,
       "t1": {
         "count": 11,
         "wr": 54.5,
@@ -926,11 +420,11 @@
         ]
       },
       "t2": {
-        "count": 16,
-        "wr": 56.2,
+        "count": 17,
+        "wr": 58.8,
         "avg_pnl": 2.51,
-        "pf": 3.04,
-        "targets": 8,
+        "pf": 3.17,
+        "targets": 9,
         "stops": 7,
         "timeouts": 1,
         "best": [
@@ -943,11 +437,11 @@
         ]
       },
       "t3": {
-        "count": 59,
-        "wr": 72.9,
-        "avg_pnl": 2.52,
-        "pf": 6.08,
-        "targets": 28,
+        "count": 60,
+        "wr": 73.3,
+        "avg_pnl": 2.64,
+        "pf": 6.42,
+        "targets": 29,
         "stops": 25,
         "timeouts": 6,
         "best": [
@@ -960,13 +454,13 @@
         ]
       },
       "claude": {
-        "count": 114,
-        "wr": 50.9,
-        "avg_pnl": 0.21,
-        "pf": 1.14,
+        "count": 121,
+        "wr": 49.6,
+        "avg_pnl": 0.13,
+        "pf": 1.09,
         "targets": 30,
-        "stops": 41,
-        "timeouts": 43,
+        "stops": 43,
+        "timeouts": 48,
         "best": [
           "XLE",
           10.62
